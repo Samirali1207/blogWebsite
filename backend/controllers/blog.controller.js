@@ -3,6 +3,7 @@ import Comment from "../models/comment.model.js";
 import cloudinary from "../utils/cloudinary.js";
 import getDataUri from "../utils/dataUri.js";
 
+//  this is a git project here 
 // Create a new blog post
 export const createBlog = async (req,res) => {
     try {
